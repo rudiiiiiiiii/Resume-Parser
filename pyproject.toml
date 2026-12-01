@@ -34,3 +34,6 @@ include = ["resume_parser*"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
+
+[tool.vercel]
+entrypoint = "resume_parser.api:app"
